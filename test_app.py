@@ -4,7 +4,7 @@ def test_home():
     client = app.test_client()
     response = client.get("/")
     assert response.status_code == 200
-    assert b"Hello from the Python CI/CD Pipeline!" in response.data
+    assert b"Hello from the Python CI/CD Pipeline! good to know it" in response.data
 
 def test_health():
     client = app.test_client()
