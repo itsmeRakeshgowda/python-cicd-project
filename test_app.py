@@ -1,17 +1,13 @@
-from flask import Flask, jsonify
+from app import app
 
-app = Flask(__name__)
+def test_home():
+    client = app.test_client()
+    response = client.get("/")
+    assert response.status_code == 200
+    assert b"Hello from the Python CI/CD Pipeline!" in response.data
 
-
-@app.route("/")
-def home():
-    return "Hello from the Python CI/CD Pipeline!"
-
-
-@app.route("/health")
-def health():
-    return jsonify(status="ok"), 200
-
-
-if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=5000)
+def test_health():
+    client = app.test_client()
+    response = client.get("/health")
+    assert response.status_code == 200
+    assert response.get_json() == {"status": "ok"}
