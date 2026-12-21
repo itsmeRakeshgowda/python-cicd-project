@@ -5,15 +5,15 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "1. The Universe loves, guides and blesses me with endless opportunities and happiness.
-
-2. I am a successful AWS DevOps Engineer, earning ₹1 lakh+ monthly with recognition and work-life balance.
-
-3. I am wealthy, muscular, healthy, confident, emotionally mature and mentally peaceful.
-
-4. I am blessed with a loving partner, building generational wealth, fulfilling parents' dreams and travelling together.
-
-5. I am respected, admired and surrounded by love, freedom, adventure, abundance and peace."
+    return """
+    <h1>My Dream Life ✨</h1>
+    <p>The Universe loves, guides and blesses me.</p>
+    <p>I am a successful AWS DevOps Engineer earning ₹1L+ monthly.</p>
+    <p>I am wealthy, muscular, healthy, confident and peaceful.</p>
+    <p>I share love, build wealth, fulfil my parents' dreams and travel with my partner.</p>
+    <p>I am respected, admired and blessed with freedom, adventure and abundance.</p>
+    <h3>I believe, I receive, I work hard and I become. ❤️</h3>
+    """
 
 
 @app.route("/health")
