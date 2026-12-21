@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Hello from the Python CI/CD Pipeline! good to know it"
+    return "Hello from the Python CI/CD Pipeline! good to know that you are testing it very well"
 
 
 @app.route("/health")
